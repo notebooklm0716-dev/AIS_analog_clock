@@ -1,0 +1,6 @@
+{
+  "name": "アナログ時計",
+  "description": "本物の機械式・クォーツ・スイス鉄道式などの運針と物理挙動を再現する高精度アナログ時計",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

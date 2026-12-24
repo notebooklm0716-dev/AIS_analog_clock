@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">アナログ時計</string>
+
+    <!-- Clock metadata & accessibility -->
+    <string name="clock_dial_content_desc">現在時刻を示すアナログ時計の文字盤。タップして操作パネルを表示または非表示</string>
+    <string name="clock_brand_title">CHRONOMETER</string>
+    <string name="clock_sub_swiss_railway">STOP-TO-GO</string>
+    <string name="clock_sub_spring_drive">GLIDE DRIVE</string>
+    <string name="clock_sub_hibeat">HI-BEAT 28800</string>
+    <string name="clock_sub_vintage">18000 VPH</string>
+    <string name="clock_sub_quartz">QUARTZ 1HZ</string>
+    <string name="clock_sub_deadbeat">DEADBEAT</string>
+
+    <!-- Header & actions -->
+    <string name="header_subtitle">高精度アナログ時計</string>
+    <string name="action_fullscreen_enter">全画面時計モード</string>
+    <string name="action_fullscreen_exit">操作パネルを表示</string>
+    <string name="action_settings">調整</string>
+    <string name="action_lume_on">夜光オン</string>
+    <string name="action_lume_off">夜光オフ</string>
+    <string name="action_sound_on">秒針音オン</string>
+    <string name="action_sound_off">秒針音オフ</string>
+    <string name="action_keep_awake">常時点灯</string>
+    <string name="action_preview_12">12時ジャンプ確認</string>
+
+    <!-- Movement section -->
+    <string name="section_movement">運針モーション</string>
+    <string name="section_dial">文字盤スタイル</string>
+    <string name="section_physics">駆動チューニング</string>
+    <string name="section_display">表示オプション</string>
+
+    <!-- Movement names & descriptions -->
+    <string name="mov_swiss_railway_name">スイス鉄道式</string>
+    <string name="mov_swiss_railway_desc">58.5秒で一周し、12時位置で1.5秒停止してから分針が跳ねます</string>
+    <string name="mov_spring_drive_name">スイープ連続</string>
+    <string name="mov_spring_drive_desc">途切れなく滑らかに流れる完全連続駆動（スプリングドライブ風）</string>
+    <string name="mov_hibeat_name">機械式ハイビート</string>
+    <string name="mov_hibeat_desc">毎秒8振動（28,800 vph）の細やかな刻みと微細な減衰挙動</string>
+    <string name="mov_vintage_name">機械式アンティーク</string>
+    <string name="mov_vintage_desc">毎秒5振動（18,000 vph）の温かみのある伝統的機械式リズム</string>
+    <string name="mov_quartz_name">クォーツ 1秒運針</string>
+    <string name="mov_quartz_desc">歯車のバックラッシュを再現した、わずかな反動つきの1秒ステップ</string>
+    <string name="mov_deadbeat_name">デッドビート秒針</string>
+    <string name="mov_deadbeat_desc">迷いのない鋭いジャンプとピタリと止まる高精度機構</string>
+
+    <!-- Dial names -->
+    <string name="dial_obsidian">オブシディアン</string>
+    <string name="dial_ivory">アイボリー</string>
+    <string name="dial_railway">ステーション白</string>
+    <string name="dial_navy">マリンネイビー</string>
+
+    <!-- Physics tuning -->
+    <string name="label_overshoot">反動・オーバーシュート</string>
+    <string name="label_damping">制動・減衰</string>
+    <string name="label_digital_readout">デジタル秒・振動数表示</string>
+    <string name="label_date_window">日付窓を表示</string>
+    <string name="label_lume_mode">夜光モード（ルミノバ）</string>
+    <string name="label_tick_sound">チクタク音</string>
+    <string name="label_haptic_tick">触覚フィードバック</string>
+    <string name="label_keep_screen_on">画面を常時点灯</string>
+    <string name="label_reset_physics">初期値に戻す</string>
+    <string name="hint_tap_clock">文字盤タップで全画面表示</string>
+    <string name="hint_time_sync">端末時刻に同期中</string>
+</resources>
